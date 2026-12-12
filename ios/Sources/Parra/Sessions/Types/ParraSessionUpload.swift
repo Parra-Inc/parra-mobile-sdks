@@ -8,7 +8,7 @@
 
 import Foundation
 
-/// Events for a session are stored seperately and must be put together with the
+/// Events for a session are stored separately and must be put together with the
 /// session object before uploading it.
 struct ParraSessionUpload: Encodable {
     // MARK: - Lifecycle
